@@ -1,1 +1,7 @@
-Welcome to the JujutsuKaisenWebsite wiki!
+# Welcome to the JujutsuKaisenWebsite wiki!
+
+
+## Ding Ding
+
+
+## Ding ding ding
